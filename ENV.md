@@ -1,6 +1,6 @@
 # Dokumentasi Environment Variables (ENV) — SI DIKA
 
-Dokumen ini berisi daftar lengkap variabel lingkungan (*environment variables*) yang digunakan pada aplikasi **SI DIKA (Sistem Kasir Digital)**, mencakup kategori **Wajib (Required)** dan **Opsional (Optional)** beserta fungsi dan nilai bawaannya.
+Dokumen ini berisi daftar lengkap variabel lingkungan (*environment variables*) yang digunakan pada aplikasi **SI DIKA (Sistem Digital Kasir)**, mencakup kategori **Wajib (Required)** dan **Opsional (Optional)** beserta fungsi dan nilai bawaannya.
 
 ---
 

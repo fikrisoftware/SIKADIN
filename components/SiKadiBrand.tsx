@@ -45,7 +45,7 @@ export function SiKadiIcon({
     >
       <img
         src="/images/si-kadi-logo.jpg"
-        alt="SI DIKA — Sistem Kasir Digital"
+        alt="SI DIKA — Sistem Digital Kasir"
         referrerPolicy="no-referrer"
         onError={() => setImgError(true)}
         className="w-full h-full object-cover"

@@ -58,8 +58,8 @@ const PROMO_VIDEOS: PromoVideoItem[] = [
   {
     id: 'si-dika',
     shortTab: '01. SI DIKA & One Payment',
-    title: 'SI DIKA · Sistem Kasir, Inventori & One Payment System',
-    subtitle: 'Sistem Kasir, Inventori, Pembayaran Terpadu & Analitik UMKM bersama KADIN Indonesia',
+    title: 'SI DIKA · Sistem Digital Kasir',
+    subtitle: 'Kasir, stok, pembayaran, dan analitik untuk UMKM bersama KADIN Indonesia',
     src: '/downloads/Video_Promosi_SI_DIKA.mp4?v=2',
     poster: '/images/video-poster-sidika.png?v=2',
     meta: 'Full HD · Narasi',
@@ -163,7 +163,7 @@ export function WelcomeScreen() {
                     <span className="mx-2 text-blue-300/50" aria-hidden="true">
                       ·
                     </span>
-                    <span className="text-blue-200">Sistem Kasir Digital</span>
+                    <span className="text-blue-200">Sistem Digital Kasir</span>
                   </div>
                 </div>
 
@@ -173,9 +173,8 @@ export function WelcomeScreen() {
                 </h1>
 
                 <p className="text-base sm:text-lg text-blue-100/85 leading-relaxed max-w-xl mb-8">
-                  Platform kasir digital dan One Payment System terpadu untuk warung, kedai, dan
-                  pelaku UMKM Indonesia. Kelola transaksi harian, stok inventori, database
-                  pelanggan, promosi digital, dan analisis kinerja usaha dalam satu ruang kerja.
+                  Aplikasi kasir untuk warung, kedai, dan UMKM. Transaksi, stok, pelanggan, dan
+                  promosi diatur dari satu tempat.
                 </p>
 
                 <div className="flex flex-wrap items-center gap-4">
@@ -368,7 +367,7 @@ export function WelcomeScreen() {
             <div className="max-w-2xl mb-10">
               <p className="text-sm font-semibold text-kadin-orange mb-2">Empat Pilar Operasional</p>
               <h2 className="text-2xl sm:text-3xl font-bold text-navy-900 tracking-tight [text-wrap:balance]">
-                Semua kebutuhan kasir, pembayaran, dan pertumbuhan usaha dalam satu aplikasi
+                Kasir, pembayaran, dan stok dalam satu aplikasi
               </h2>
             </div>
 
@@ -399,12 +398,11 @@ export function WelcomeScreen() {
               <SiKadiIcon size="lg" variant="dark" />
               <div>
                 <h2 className="text-xl font-bold text-white mb-1.5">
-                  SI DIKA — Sistem Kasir Digital
+                  SI DIKA · Sistem Digital Kasir
                 </h2>
                 <p className="text-sm text-blue-100/85 leading-relaxed">
-                  SI DIKA (Sistem Kasir Digital) hadir membantu perusahaan dan pelaku UMKM
-                  mencatat transaksi lebih cepat dengan One Payment System, menjaga stok tetap
-                  akurat, merawat pelanggan setia, serta membaca arah pertumbuhan omzet setiap hari.
+                  Catat transaksi lebih cepat, jaga stok tetap akurat, rawat pelanggan setia, dan
+                  lihat omzet usaha setiap hari.
                 </p>
               </div>
             </div>
@@ -428,8 +426,7 @@ export function WelcomeScreen() {
                 Bekerja Sama dengan Kamar Dagang dan Industri Indonesia (KADIN)
               </h3>
               <p className="text-sm text-slate-600 mt-1 max-w-2xl">
-                Bersinergi mempercepat digitalisasi pencatatan usaha, One Payment System, ekosistem
-                desa &amp; daerah, dan pertumbuhan ekonomi pelaku UMKM di seluruh Indonesia.
+                Mempercepat digitalisasi pencatatan usaha dan pertumbuhan UMKM di seluruh Indonesia.
               </p>
             </div>
             <div className="flex items-center gap-4 px-5 py-3 bg-slate-50 border border-slate-200 rounded-xl shrink-0">
@@ -461,7 +458,7 @@ export function WelcomeScreen() {
             <span className="text-kadin-orange-light">Bisnis Makin Cuan</span>
           </div>
           <span>
-            © {new Date().getFullYear()} SI DIKA · Sistem Kasir Digital · Bekerja sama dengan
+            © {new Date().getFullYear()} SI DIKA · Sistem Digital Kasir · Bekerja sama dengan
             KADIN Indonesia
           </span>
         </div>

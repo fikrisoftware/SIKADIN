@@ -2,20 +2,20 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'SI DIKA — UMKM Naik Kelas, Bisnis Makin Cuan',
+  title: 'SI DIKA · UMKM Naik Kelas, Bisnis Makin Cuan',
   description:
-    'SI DIKA (Sistem Kasir Digital) & One Payment System: Kasir POS, Inventori, Database Pelanggan, Pemasaran Digital, dan Analisis Kinerja bekerja sama dengan KADIN Indonesia.',
+    'SI DIKA (Sistem Digital Kasir) & One Payment System: Kasir POS, Inventori, Database Pelanggan, Pemasaran Digital, dan Analisis Kinerja bekerja sama dengan KADIN Indonesia.',
   openGraph: {
-    title: 'SI DIKA — UMKM Naik Kelas, Bisnis Makin Cuan',
+    title: 'SI DIKA · UMKM Naik Kelas, Bisnis Makin Cuan',
     description:
-      'Platform terpadu Kasir UMKM, Inventory, One Payment System, CRM Pelanggan, Pemasaran Digital, dan Analisis Kinerja Bisnis.',
+      'Kasir UMKM dengan stok, pembayaran, data pelanggan, promosi, dan laporan usaha.',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'SI DIKA — UMKM Naik Kelas, Bisnis Makin Cuan',
+    title: 'SI DIKA · UMKM Naik Kelas, Bisnis Makin Cuan',
     description:
-      'Platform terpadu Kasir UMKM, Inventory, One Payment System, CRM Pelanggan, Pemasaran Digital, dan Analisis Kinerja Bisnis.',
+      'Kasir UMKM dengan stok, pembayaran, data pelanggan, promosi, dan laporan usaha.',
   },
 };
 
