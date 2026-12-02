@@ -163,7 +163,7 @@ export function WelcomeScreen() {
                     <span className="mx-2 text-blue-300/50" aria-hidden="true">
                       ·
                     </span>
-                    <span className="text-blue-200">Sistem Kasir dan Inventori</span>
+                    <span className="text-blue-200">Sistem Kasir Digital</span>
                   </div>
                 </div>
 
@@ -399,10 +399,10 @@ export function WelcomeScreen() {
               <SiKadiIcon size="lg" variant="dark" />
               <div>
                 <h2 className="text-xl font-bold text-white mb-1.5">
-                  SI DIKA — Sistem Kasir dan Inventori
+                  SI DIKA — Sistem Kasir Digital
                 </h2>
                 <p className="text-sm text-blue-100/85 leading-relaxed">
-                  SI DIKA (Sistem Kasir dan Inventori) hadir membantu perusahaan dan pelaku UMKM
+                  SI DIKA (Sistem Kasir Digital) hadir membantu perusahaan dan pelaku UMKM
                   mencatat transaksi lebih cepat dengan One Payment System, menjaga stok tetap
                   akurat, merawat pelanggan setia, serta membaca arah pertumbuhan omzet setiap hari.
                 </p>
@@ -461,7 +461,7 @@ export function WelcomeScreen() {
             <span className="text-kadin-orange-light">Bisnis Makin Cuan</span>
           </div>
           <span>
-            © {new Date().getFullYear()} SI DIKA · Sistem Kasir dan Inventori · Bekerja sama dengan
+            © {new Date().getFullYear()} SI DIKA · Sistem Kasir Digital · Bekerja sama dengan
             KADIN Indonesia
           </span>
         </div>

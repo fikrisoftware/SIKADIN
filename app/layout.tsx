@@ -4,7 +4,7 @@ import './globals.css';
 export const metadata: Metadata = {
   title: 'SI DIKA — UMKM Naik Kelas, Bisnis Makin Cuan',
   description:
-    'SI DIKA (Sistem Kasir dan Inventori) & One Payment System: Kasir POS, Inventori, Database Pelanggan, Pemasaran Digital, dan Analisis Kinerja bekerja sama dengan KADIN Indonesia.',
+    'SI DIKA (Sistem Kasir Digital) & One Payment System: Kasir POS, Inventori, Database Pelanggan, Pemasaran Digital, dan Analisis Kinerja bekerja sama dengan KADIN Indonesia.',
   openGraph: {
     title: 'SI DIKA — UMKM Naik Kelas, Bisnis Makin Cuan',
     description:

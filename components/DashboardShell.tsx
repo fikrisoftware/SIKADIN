@@ -516,7 +516,7 @@ export function DashboardShell() {
                 <SiKadiIcon size="md" variant="dark" />
                 <div>
                   <h2 className="text-base font-bold text-white">
-                    Selamat Datang di SI DIKA — Sistem Kasir dan Inventori
+                    Selamat Datang di SI DIKA — Sistem Kasir Digital
                   </h2>
                   <p className="text-sm text-blue-100/85 mt-1 max-w-2xl">
                     Ruang kerja SI DIKA siap dipakai. Tambahkan produk pertama sendiri atau muat
